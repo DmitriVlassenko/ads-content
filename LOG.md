@@ -80,3 +80,4 @@
 2026-11-19 | Pinterest | leg&go Lumo soft blocks | 6afabb1c8e87c256a3c1b34b | scheduled 12:30
 2026-11-20 | Pinterest | Montessori climbing arch | 6afabb1d60a910801c7bd3e1 | scheduled 20:00
 2026-11-21 | Pinterest | Little Lights flamingo lamp | 6afabb1ed7e5fee638aef5da | scheduled 12:30
+2026-12-01 | NOTE | Scheduled run. BLOCKED: all three Buffer channels (Instagram, TikTok, Pinterest) report isDisconnected=true. Queue is empty (nothing scheduled after 25.11.; last sent post 25.11.). Errored posts: IG flamingo 25.11 ("Buffer has lost authorization... refresh your channel"), TikTok Luula 25.11 ("Refresh your TikTok channel, then Retry"), plus 4 older IG Shopify-CDN carousels (baby gym 16.11, 4Smart mat 18.11, IGLU tunnel 21.11 = "issue with the media"). No videos rendered and no posts queued, since they could not publish until the owner reconnects the channels in Buffer (Manage Channels > refresh/reconnect).
